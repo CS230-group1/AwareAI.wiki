@@ -1,5 +1,4 @@
-# Ethical Business Plan<br>
-In this page we introduce our business as well as address the potential ethical problems that may arise surrounding our business plan.
+### In this page we introduce our business as well as address the potential ethical problems that may arise surrounding our business plan.
 
 ## 1.A Company Name:
 ### AwareAI
