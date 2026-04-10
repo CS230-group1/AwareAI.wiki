@@ -54,10 +54,73 @@ can provide?
 * How can we help those with busy schedules better prioritize their health?
 * What ways can we ensure the care we provide is safe and helpful for our users?
 
+<!--
+
+
+>>>>> SECTION 1.C STARTS HERE (OKR'S) <<<<<
+
+
+-->
+
 ## 1.C Strategy with Ethical Impacts and Ethical Safeguards
 ### 1.C.1 Early Health Risk Detection & Alerting
+> **1.C.1.1 Objective and Key Result**<br>
+
+> **1.C.1.2 Metric(s) With Experiment(s)**<br>
+
+> **1.C.1.3 Ethical Impact(s)/Issues(s)**<br>
+
+> **1.C.1.4 Ethical Safeguard**<br>
 
 ### 1.C.2 Burnout & Focus Loss Prevention
+> **1.C.2.1 Objective and Key Result**<br>
+The objective of this OKR involved the use AI integrated with smartwatch data and the user's
+symptom logs to help detect early health risks before they get worse. The focus would be in
+physical warning signs, such as abnormal heart rate, dizziness, numbness, fatigue, odd
+sensations, or other symptoms that may show something is off. One key result we hope to aim
+for is for the app to reach at least 80-85% accuracy on early warning alerts before release by
+comparing it to a clinical test dataset. Another key result is to keep false positive alerts below
+25-12% within 3 months of launch so users are not getting too many alerts that are wrong or not
+helpful. A third key result is to have at least 70-75% of users share feedback that the alert or
+health summary helped them notice patterns and/or prepare questions or concerns for their next
+doctor visit within the first 60-90 days.
+
+> **1.C.2.2 Metric(s) With Experiment(s)**<br>
+The metrics for this OKR would look at how accurate the alerts are, how often the app gives
+alerts that are wrong, and whether users actually feel like the alerts are useful. One metric
+would be how accurate the alerts are. The goal would be to be at least 80-85% accuracy when
+compared to a clinical test dataset or similar data. Another metric would be the false positive
+rate, with the goal of > 20% within 3 months. A third metric would be whether at least 75-80% of
+users say the app helped them notice symptoms better and feel more prepared for doctor visits.
+One experiment could be testing the app with sample health data, like heart rate changes, and
+symptom logs, to see if it can catch warning signs correctly. This would involve having actual
+human studies to have better accuracy. Another experiment could be having a test group wear
+their smartwatch every day and log symptoms like dizziness, numbness, fatigue, or other
+unusual sensations, so the team can compare what the app picks up to what the user actually
+felt, and a group with no to little symptoms. A third experiment could be asking users if the
+doctor visit summary helped them remember important symptoms, questions, or patterns they
+wanted to bring up at their appointment.
+
+> **1.C.2.3 Ethical Impact(s)/Issues(s)**<br>
+One ethical impact of this OKR is that it could help people notice physical/mental health
+changes earlier and keep better track of symptoms over time. That could be really helpful for
+people with chronic conditions or anyone who has symptoms that come and go and are hard to
+remember later. It could also help users feel more prepared when talking to a doctor because
+they would already have a record of what they felt and when it happened. The ethical issues
+would mostly be privacy, accuracy, and making sure users do not panic. Privacy would be
+important to keep in mind since the app would collect personal health information. Another issue
+is that if the alerts or summaries are wrong, users could get worried for no reason. There is also
+the risk that users may rely too much on the app and treat it like a diagnosis.
+
+> **1.C.2.4 Ethical Safeguard**<br>
+In order to help with these issues, the app needs to be advertised as a support tool only and
+explain how it is only there to help users notice possible warning signs and track patterns. The
+alerts should have a calm and supportive tone and not sound concerning. Another safeguard is
+that the personal health data should stay private and only be visible to the user unless they
+choose to share it personally. The app should also let users control what gets logged, edited,
+deleted, or added to their doctor summary. The goal is to test and improve over time so there is
+more accuracy in alerts and to reduce false positives. These safeguards would help make the
+app feel more private and helpful
 
 ### 1.C.3 Sensitive Data Privacy & Security
 > **1.C.3.1 Objective and Key Result**<br>
@@ -145,3 +208,10 @@ described in G. Suma’s article regarding Data Security practices [2], regular 
 important in finding security weaknesses and ensuring the security practices are up to date.
 
 ### 1.C.4 Responsible AI Accuracy & User Trust
+> **1.C.4.1 Objective and Key Result**<br>
+
+> **1.C.4.2 Metric(s) With Experiment(s)**<br>
+
+> **1.C.4.3 Ethical Impact(s)/Issues(s)**<br>
+
+> **1.C.4.4 Ethical Safeguard**<br>
