@@ -50,13 +50,99 @@ create an app that helps people track what they are feeling, understand how thei
 reacts to certain tasks or situations, and be better prepared to take care of their health.
 
 ### 1.B.4 Key Questions
-- How can AwareAI improve the care that patients receive and the care that doctors
+* How can AwareAI improve the care that patients receive and the care that doctors
 can provide?
-- How can we help those with busy schedules better prioritize their health?
-- What ways can we ensure the care we provide is safe and helpful for our users?
+* How can we help those with busy schedules better prioritize their health?
+* What ways can we ensure the care we provide is safe and helpful for our users?
 
 ## 1.C Strategy with Ethical Impacts and Ethical Safeguards
 ### 1.C.1 Early Health Risk Detection & Alerting
+
 ### 1.C.2 Burnout & Focus Loss Prevention
+
 ### 1.C.3 Sensitive Data Privacy & Security
+> **1.C.3.1 Objective and Key Result**<br>
+The objective of the Data Privacy and Security OKR is to protect the personal data that is
+collected from our users, including but not limited to users’ health history, health marker and
+personal log entries, and health and lifestyle trends created by our AI-generated insights. We will
+ensure our full transparency of our security standards and protocols with our users.
+
+> **1.C.3.2 Metric(s) With Experiment(s)**<br>
+It is important that we build trust with our users, ensuring their confidence with us
+handling their private data. We will be measuring our user trust with a survey, asking a minimum
+of 300 users a number of questions one week after they sign up.
+We first would like to ensure our transparency regarding the privacy of their data is
+acceptable, asking the following yes/no questions: “Are you satisfied with the transparency of
+our privacy policy?” “Do you feel confident that AwareAI safely protects your data?” We expect
+at a 90% or greater positive response from our users to deem this metric acceptable.
+We will also strengthen data privacy by limiting the amount of private data that is
+collected from our users. We will track the use of our app’s features and every quarter we will
+determine which features have a usage rate of less than 10% of our current user base. Similarly,
+we will track user activity, which can allow us to delete accounts that have been inactive for two
+years along with their data.
+
+> **1.C.3.3 Ethical Impact(s)/Issues(s)**<br>
+Section 1.6 of the ACM Code of Ethics Document [1] explains that computing
+professionals have the ethical responsibility to be transparent with users’ data. AwareAI requires
+users’ private health information, so it is important that our users know what data is being
+collected and how that data is being used. It also means that the data being collected must be
+relevant to the application’s features. ACLU v. Clapper (2015) [3] represents a case where users’
+phone metadata was collected and used by the United States’ government, who was unable to
+prove the amount of collected data related to their investigations. Data collection can have a
+similar ethical impact regarding AwareAI, as we require the personal health data of our users, so
+it is important that the data we collect is relevant to our application’s features.
+
+**Expected Ethical Impact Risk Table**
+<!-- TABLE START -->
+<table>
+<tr>
+<th>Stake Holder</th>
+<th>Financial Risk</th>
+<th>Privacy Risk</th>
+<th>Conflicting Interest Risk</th>
+</tr>
+<tr>
+<td>Customer</td>
+<td>none</td>
+<td>high</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Company</td>
+<td>mid</td>
+<td>none</td>
+<td>none</td></tr>
+<tr>
+<td>Doctor</td>
+<td>none</td>
+<td>low</td>
+<td>none</td></tr>
+</table>
+<!-- TABLE END -->
+
+- **Customer/User Stakeholder:** There are no direct financial or conflicting interest risks
+for our users regarding data privacy and security. The privacy risk for users is high, as the
+concern is for their private data. Users can have their data stolen and used without their
+permission. There can also be a lack of transparency, where their data is not being used
+for what they intended.
+- **Company Stakeholder:** There is a moderate financial risk for company stakeholders, as
+potential security breaches, failures, or lack of trust can negatively impact the user base
+and decrease the company’s value. There are no privacy or conflicting interest risks for
+the company stakeholders.
+- **Doctor Stakeholder:** There is no financial or conflicting interest risk for our doctor
+stakeholders regarding data privacy and security. The privacy risk is low as potential
+security breaches may indirectly affect the trust with doctors who may advocate for this
+company.
+> **1.C.3.4 Ethical Safeguard**<br>
+Ensuring our data collection is relevant and useful to the features of our application will
+be the focus of our safeguards. As previously mentioned, one safeguard would be to remove
+unused application features that collect user data. We will do this by tracking the usage of our
+features, and every quarter remove the features with a usage rate of less than 10% along with its
+data. Collecting unnecessary data can be dangerous and hurt user trust, so any unused data will
+be deleted.
+We will also perform annual data privacy and security audits by third-party professionals
+which will help us find security weaknesses and ensure our security practices are up to date. As
+described in G. Suma’s article regarding Data Security practices [2], regular security audits are
+important in finding security weaknesses and ensuring the security practices are up to date.
+
 ### 1.C.4 Responsible AI Accuracy & User Trust
