@@ -337,9 +337,91 @@ important in finding security weaknesses and ensuring the security practices are
 
 ### 1.C.4 Responsible AI Accuracy & User Trust
 > **1.C.4.1 Objective and Key Result**<br>
+Objective: Our objective is to ensure the AI behind our app is accurate, explainable,
+and consistently improved so that our users trust its insights and are never misled or
+harmed by a flawed recommendation.<br>
+• We will publish a plain-language explanation for every AI-generated insight at
+launch.<br>
+• We will conduct quarterly bias audits on our AI outputs across demographic
+groups (age, gender, ethnicity) with results reviewed by an independent ethics
+board, beginning within 6 months of launch.<br>
+• We will achieve a rating of 4.0 or higher for the in-app survey question "I
+understand why the app gave me this suggestion" within the first 90 days of
+launch.
 
 > **1.C.4.2 Metric(s) With Experiment(s)**<br>
+It is important that we build trust with our users, ensuring their confidence in the
+AI-generated insights our app delivers. We will measure AI transparency through a one
+question in-app survey: "I understand why the app gave me this suggestion" on a scale
+of 1 to 5, presented after each insight. Our target is a mean score of 4.0 or higher within
+the first 90 days, tracked weekly and segmented by insight type (sleep, activity, heart
+rate).<br>
+Every quarter, we will run a demographic bias audit comparing recommendation
+distributions across age, biological sex, and self-reported ethnicity. Any output category
+where one group receives a recommendation more than 15% above or below the
+population mean will be flagged for model review.
 
 > **1.C.4.3 Ethical Impact(s)/Issues(s)**<br>
+When our AI makes health recommendations without explaining its reasoning, it
+operates as a black box. Without explanation, users cannot tell if a recommendation is
+right for them, notice when something is wrong, or make a truly informed choice.
+Section 1.6 of the ACM Code of Ethics [1] obligates us to be transparent and avoid
+misleading users. Without that transparency, a user receiving an unexplained heart rate
+alert may panic, delay real medical care, or self-treat harmfully.<br>
+There is also an equity concern. AI models underrepresenting certain demographics
+perform less accurately for those groups, which in healthcare can directly worsen
+outcomes. Because our user base spans diverse ages and backgrounds, bias auditing
+is an ethical requirement, not merely a compliance exercise.
+
+**Expected Ethical Impact Risk Table**
+<!-- TABLE START -->
+<table>
+<tr>
+<th>Stake Holder</th>
+<th>Financial Risk</th>
+<th>Privacy Risk</th>
+<th>Conflicting Interest Risk</th>
+</tr>
+<tr>
+<td>Customer</td>
+<td>none</td>
+<td>high</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Company</td>
+<td>mid</td>
+<td>none</td>
+<td>none</td></tr>
+<tr>
+<td>Doctor</td>
+<td>none</td>
+<td>low</td>
+<td>none</td></tr>
+</table>
+<!-- TABLE END -->
+
+- **Customer/User Stakeholder:** No financial or conflicting interest risk. Privacy risk is high — a flawed
+unexplained insight could lead users to adopt harmful behaviors or ignore genuine
+medical signals.
+- **Company Stakeholder:** Moderate financial risk. A publicized harmful recommendation could trigger
+regulatory scrutiny and user churn. Proactively providing insight rationale and auditing
+directly reduces this risk.
+- **Doctor Stakeholder:** No financial or conflicting interest risk. Low privacy risk, but clinicians
+who act on unexplained AI output share responsibility for the outcome. Clear rationales
+in our reports reduce this risk.
 
 > **1.C.4.4 Ethical Safeguard**<br>
+We will implement four safeguards to keep our AI accurate, explainable, and equitable.<br>
+• Mandatory plain-language rationale on every insight, identifying the specific data
+points behind each recommendation. Users can always tap an insight to see the
+underlying data and dispute or override it.<br>
+• Independent quarterly ethics board review — comprising at least one clinician,
+one patient advocate, and one AI ethics researcher — with binding authority to
+require model changes before our next release.<br>
+• Clinical sign-off required for any change to health alert logic, including threshold
+adjustments or wording updates, before we deploy to production.<br>
+• User dispute and override mechanism, allowing users to flag any
+recommendation as incorrect and submit feedback to our model improvement
+team. Dispute rates will serve as a secondary quality signal alongside survey
+scores.
