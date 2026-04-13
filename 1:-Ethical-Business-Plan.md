@@ -243,12 +243,129 @@ their data is being handled right.
 
 ### 1.C.2 Burnout and Focus Loss Prevention
 > **1.C.2.1 Objective and Key Result**<br>
+The objective of one OKR is to help detect the signs of loss of focus, burnout, and emotional
+exhaustion so users can slow down before it gets worse. For the app to slow it down, it will use
+scores on sleep quality, heart rate variability, activity, and self reported mood to make a score for
+a burnout risk. One key result is to launch a burnout risk score that will have above 80%
+correlation to validate burnout self assessment scale within 6 months. Another key result would
+be to deliver focus and tell users to take breaks or do breathing exercises with 60% of them
+within 90 days of launch. The last key result is to show improvement in the average sleep
+quality for users and a self reported stress over a 60 day use window.
 
 > **1.C.2.2 Metric(s) With Experiment(s)**<br>
+The metrics for this OKR are action rates after alerts, alert clarity and trust, and false alarm rate
+with fairness across groups. The first experiment is to have a 12 week pilot study with around
+250 users. Before the pilot starts, we would count opening a breathing exercise, accepting a
+rest reminder, logging mood or symptoms, checking glucose again, reading the explanation
+screen, or choosing a care option as a meaningful action. The action rate would be measured
+by counting the number of alerts that would lead to the meaningful actions within 24 hours. This
+number would then be divided by the total number of alerts.<br>
+The second experiment would be to use a short survey after each alert. The survey would ask
+the user if they think that the alert was easy to understand, matched with how the user is
+feeling, gave a clear next step, and felt respectful and trustworthy. Each question would be
+scaled from 1 to 5. The final score would be the average of the answers multiplied by 20.<br>
+The third experiment measures false alarms and fairness. Every alert screen will have quick
+feedback buttons like helpful, not relevant, and wrong. Each week, a clinician and a data
+scientist would do a review on a random group of flagged alerts.
 
 > **1.C.2.3 Ethical Impact(s)/Issues(s)**<br>
+Burnout is a very well known but often invisible problem. There are people that do not know they
+are overwhelmed until they are already in crisis. Having an app to surface these patterns can
+help mental health and normalize having breaks. This is an important ethical impact because
+the app will improve awareness and support earlier self care.<br>
+But this OKR also has some ethical risks. The first risk is privacy. The app does collect sensitive
+information from the user. Stress patterns, mood logs, symptoms, food records, and glucose
+entries can reveal private parts of a person’s life. A privacy problem can happen if the company
+shares information with ad tools, analytics tools, or outside sources without any clear
+permission. There was a similar problem that appeared in the FTC action against GoodRx. The
+agency wrote that digital health companies should not “"cash in on consumers' extremely
+sensitive and personally identifiable health information"[3]. This case is similar because AwareAi
+would also collect highly personal health data.<br>
+The second risk would be false reassurance or false alarm. If the app had missed a real pattern,
+the user might wait too long to get help. If it warns them too often, the user might become
+anxious or start to ignore the alerts. A third risk is bias. Wearable sensors and AI models may
+not work equally well for everyone. A systematic review found mixed evidence, but some studies
+reported lower heart rate accuracy for dark skinned users [4]. The fourth risk is loss of
+autonomy. The helpful nudges from alerts can become pressure if the app uses guilt, fear, or
+repeated reminders.
+
+**Expected Ethical Impact Risk Table**
+<!-- TABLE START -->
+<table>
+<tr>
+<th>Stake Holder</th>
+<th>Financial Risk</th>
+<th>Privacy Risk</th>
+<th>Conflicting Interest Risk</th>
+</tr>
+<tr>
+<td>User</td>
+<td>mid</td>
+<td>high</td>
+<td>mid</td>
+</tr>
+<tr>
+<td>Family/Caregiver</td>
+<td>low</td>
+<td>mid</td>
+<td>mid</td>
+</tr>
+<tr>
+<td>Clinician</td>
+<td>low</td>
+<td>mid</td>
+<td>mid</td>
+</tr>
+<tr>
+<td>Company</td>
+<td>high</td>
+<td>mid</td>
+<td>high</td>
+</tr>
+<tr>
+<td>Smartwatch/Cloud Partners</td>
+<td>mid</td>
+<td>mid</td>
+<td>mid</td>
+</tr>
+</table>
+<!-- TABLE END -->
+
+The user has the highest privacy and rights risk because the user is the source of the sensitive
+data. The company has high financial and conflict of interest risk because weak privacy, weak
+safety, or biased alerts can lead to lost trust and legal problems. Family members, clinicians,
+and outside technology partners face lower risk but they still have real risk because they may
+handle, receive, or depend on private information.
 
 > **1.C.2.4 Ethical Safeguard**<br>
+The first safeguard is privacy by default. The app should collect only the necessary information
+needed for the alert feature. Most quick processing should happen on the device. Cloud upload
+should be limited and every sharing path should have a requirement to have separate opt-in
+consent. The app should not use ad trackers that receive health data. We would get help from a
+privacy engineer, security engineer, product manager, clinician advisor, and a small user
+advisory group. It will be measured with privacy audits, encryption checks, deletion request
+completion time, and a target of zero unauthorized third party disclosures. This safeguard is
+supported by the NIST AI Risk Management Framework and the World Health Organization
+guidance on AI for health [1][2].<br>
+The second safeguard is transparent and also respectful alerts. Every alert should explain in
+plain language what changed, why the app noticed it, and what choices the user has next. The
+alert should include dismiss, snooze, and learn more options. It should also have a disclaimer
+that this is not a doctor and that the result is only based on pattern warnings. We would get help
+from a UX writer, accessibility specialist, mental health professional, clinician advisor, and users
+from different backgrounds. It will be measured through a clarity score, complaint rate, opt-out
+rates, and comprehension testing. This safeguard is consistent with WHO guidance on
+transparency and human oversight, and with FDA guidance that software based decision
+support should clearly communicate the basis and limits of recommendations [2][5].<br>
+The third safeguard is fairness testing before every major release. The company will test
+performance across age, race, gender, income range, and device brand. If there is a group with
+worse false alarms or missed alerts, the release should pause until the problem is resolved. We
+would get help from data scientists, clinicians, a statistician, and community representatives.
+The fourth safeguard is clear safety boundaries. The company will describe the app as an early
+warning and self management support tool unless it has stronger evidence and proper
+regulatory path. Effectiveness can be measured with a fairness dashboard, missed event audits,
+false alarm rates, and user understanding tests. These safeguards are also supported by NIST
+risk management guidance, WHO recommendations on inclusive and safe health AI, and FDA
+guidance on clinical decision support software[1][2][5].
 
 ### 1.C.3 Sensitive Data Privacy & Security
 > **1.C.3.1 Objective and Key Result**<br>
