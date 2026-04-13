@@ -65,53 +65,181 @@ can provide?
 ## 1.C Strategy with Ethical Impacts and Ethical Safeguards
 ### 1.C.1 Early Health Risk Detection & Alerting
 > **1.C.1.1 Objective and Key Result**<br>
-The objective of this OKR involved the use AI integrated with smartwatch data and the user's
-symptom logs to help detect early health risks before they get worse. The focus would be in
-physical warning signs, such as abnormal heart rate, dizziness, numbness, fatigue, odd
-sensations, or other symptoms that may show something is off. One key result we hope to aim
-for is for the app to reach at least 80-85% accuracy on early warning alerts before release by
-comparing it to a clinical test dataset. Another key result is to keep false positive alerts below
-25-12% within 3 months of launch so users are not getting too many alerts that are wrong or not
-helpful. A third key result is to have at least 70-75% of users share feedback that the alert or
-health summary helped them notice patterns and/or prepare questions or concerns for their next
-doctor visit within the first 60-90 days.
+One OKR for AwareAI is #1: Early Health Risk Detection and Alerting. One
+objective is for the app to use AI, smartwatch data, and user symptom logs to help
+users notice early warning signs before their symptoms get worsen or even if they start
+to get symptoms. This signs we are hoping to focus on is on abnormal heart rate,
+dizziness, numbness, fatigue, or other unusual symptoms. One key milestone for this
+OKR is for the app to reach about 80–85% accuracy for early warning alerts before it is
+released to public. This is only to have a higher chance of accuracy and early trust from
+user. Another checkpoint is keeping false positive alerts low so users do not get too
+many wrong alerts. A third checkpoint is get a rating for 70–75% of users to say the
+alerts and health summaries helped them notice patterns and feel more prepared for
+doctor visits within the first few months with a rating of 1-10. The main stakeholders in
+this OKR are the users, doctors, AwareAI, smartwatch companies, family
+members/caregivers, and healthcare organizations. The main customers would likely be
+people who already use smartwatches, people with chronic conditions, older adults, and
+people who want help tracking symptoms over time, and those who want awareness in
+health. These users can come from different races, genders, and income levels, and
+they may have different reasons for using the app. Some may want peace of mind,
+while others may want better symptom tracking for ongoing health problems. Income
+matters because not everyone can afford a smartwatch or a paid health app, so some
+groups may have less access. Unfortunately apps costs money, employees cost must,
+thus the app would have a montly fee for regular use. Race and gender will not matter
+since the app is designed to support general human health monitoring instead of
+targeting one specific group. Doctors are affected when users bring in summaries or
+alerts during appointments, since that could help start a conversation involving concerns
+but could also create confusion if the app is wrong. Family members/caregivers may
+also be affected because they may help the user respond to alerts or may worry if the
+app sends too many warnings. Smartwatch companies are also stakeholders because
+AwareAI depends on their devices to collect data. AwareAI will be responsible for
+making the system accurate, safe, and private. Healthcare organizations are also
+stakeholders because the app deals with personal health information, so it has to follow
+privacy and safety rules.
 
 > **1.C.1.2 Metric(s) With Experiment(s)**<br>
-The metrics for this OKR would look at how accurate the alerts are, how often the app gives
-alerts that are wrong, and whether users actually feel like the alerts are useful. One metric
-would be how accurate the alerts are. The goal would be to be at least 80-85% accuracy when
-compared to a clinical test dataset or similar data. Another metric would be the false positive
-rate, with the goal of > 20% within 3 months. A third metric would be whether at least 75-80% of
-users say the app helped them notice symptoms better and feel more prepared for doctor visits.
-One experiment could be testing the app with sample health data, like heart rate changes, and
-symptom logs, to see if it can catch warning signs correctly. This would involve having actual
-human studies to have better accuracy. Another experiment could be having a test group wear
-their smartwatch every day and log symptoms like dizziness, numbness, fatigue, or other
-unusual sensations, so the team can compare what the app picks up to what the user actually
-felt, and a group with no to little symptoms. A third experiment could be asking users if the
-doctor visit summary helped them remember important symptoms, questions, or patterns they
-wanted to bring up at their appointment.
+To measure the sucess of this OKR, AwareAI will focus on three main metrics:
+alert accuracy, false positive rate, and user feedback on usefulness since the app is
+supposed to help users notice possible health warning signs early, not send alerts that
+are confusing or unhelpful. The first metric would be the accuracy of the alerts. The goal
+would be for the app to reach 80–85% accuracy before release. To test this, AwareAI
+could compare the app’s alert results to a clinical reviewed test data made up of
+smartwatch readings and symptom logs if any. For example, the app could be tested on
+500 cases, and the team would measure how many alerts were correct. The second
+metric would be the false positive rate. The goal would be to keep false positives at 20%
+or lower in the first three months. This is to have a early positive outlook from the user
+at the start. To test this, AwareAI will need to run a 90 day pilot study with about 100
+users who will have to wear their smartwatch daily and log symptoms into the app. The
+team would then review how many alerts were unnecessary and divide that by the total
+number of alerts sent to get a value. The third metric would be user usefulness
+feedback. The goal would be for at least 75–80% of users give feedback if the alerts or
+doctor summaries helped them notice symptom patterns or feel more prepared for
+doctor visits. To measure this we would give user's a short survey after 60–90 days. The
+survey could ask: On a scale of 1–10, how helpful were the alerts? On a scale of 1–10,
+how helpful was the doctor summary? Did the app help you notice symptom patterns?
+Yes/No Did the app help you feel more prepared for a doctor visit? Yes/No. Answers of
+7 or higher and Yes responses would count as positive. If at least 75% of users respond
+positively then the goal will be met. These experiments would help AwareAI measure
+whether the app is accurate, avoids too many wrong alerts, and is actually useful to
+users.
 
 > **1.C.1.3 Ethical Impact(s)/Issues(s)**<br>
-One ethical impact of this OKR is that it could help people notice physical/mental health
-changes earlier and keep better track of symptoms over time. That could be really helpful for
-people with chronic conditions or anyone who has symptoms that come and go and are hard to
-remember later. It could also help users feel more prepared when talking to a doctor because
-they would already have a record of what they felt and when it happened. The ethical issues
-would mostly be privacy, accuracy, and making sure users do not panic. Privacy would be
-important to keep in mind since the app would collect personal health information. Another issue
-is that if the alerts or summaries are wrong, users could get worried for no reason. There is also
-the risk that users may rely too much on the app and treat it like a diagnosis.
+An ethical issue with this OKR is privacy. AwareAI would collect sensitive health
+data from smartwatch data and logs. If the app collects alot of data without having limits,
+users could lose trust in it. A similar issue happened in ACLU v. Clapper, where the
+case described mass data collection as having a “chilling effect” [1]. This connects to
+AwareAI because users may feel uncomfortable if they think too much of their private
+health data is being tracked or shared. The ACM Code of Ethics also says that “only the
+minimum amount of relevant data should be collected” [2] which means AwareAI should
+only collect the data it needs and not track the rest. Another ethical issue would be
+accuracy. If the app sends too many false alerts, users may panic, waste money on
+unnecessary doctor visits, and/or stop trusting the app. In the opposite if the app misses
+an important warning sign, the user may delay getting medical help. This connects to
+the ACM principle to “Avoid harm” [2], since wrong alerts could create stress which
+would go against what the concept of this app is. There is also a risk of overreliance.
+Users may start treating the app like a diagnosis instead of a support tool. One scenario
+is if a user gets repeated alerts and becomes anxious even though nothing serious is
+wrong. Another is if the app stores detailed health patterns and that information is
+released or used incorrectly. A third is if a doctor relies too much on the summary and
+misses something the patient forgot to log.
+
+**Expected Ethical Impact Risk Table**
+<!-- TABLE START -->
+<table>
+<tr>
+<th>Stake Holder</th>
+<th>Financial Risk</th>
+<th>Privacy Risk</th>
+<th>Conflicting Interest Risk</th>
+<th>Violation of Rights Risk</th>
+</tr>
+<tr>
+<td>Users</td>
+<td>mid</td>
+<td>high</td>
+<td>mid</td>
+<td>high</td>
+</tr>
+<tr>
+<td>Doctors</td>
+<td>low</td>
+<td>low</td>
+<td>mid</td>
+<td>low</td>
+</tr>
+<tr>
+<td>AwareAI Company</td>
+<td>high</td>
+<td>mid</td>
+<td>high</td>
+<td>mid</td>
+</tr>
+<tr>
+<td>Smartwatch Companies</td>
+<td>low</td>
+<td>mid</td>
+<td>mid</td>
+<td>low</td>
+</tr>
+<tr>
+<td>Family/Caregivers</td>
+<td>low</td>
+<td>low</td>
+<td>mid</td>
+<td>low</td>
+</tr>
+<tr>
+<td>Healthcare Regulators</td>
+<td>low</td>
+<td>low</td>
+<td>high</td>
+<td>mid</td>
+</tr>
+</table>
+<!-- TABLE END -->
+
+- **User Stakeholders:** Financial risk is mid because wrong alerts could lead to unnecessary
+appointments or missed work. Privacy risk is high because health data is very personal.
+Conflicting interest is mid because users want helpful alerts, while the company may
+want more data. Violation of rights is high because misuse of health data could harm
+user privacy.
+- **Doctor Stakeholders:** Financial risk is low because they are not paying for the product. Privacy risk
+is low since they only see what the patient shares. Conflicting interest is mid because
+doctors may like summaries but not want patients relying too much on AI. Violation of
+rights is low.
+- **AwareAI Company Stakeholders:** Financial risk is high because poor alerts or privacy problems
+could hurt the business and costs are high for a start up. Potential failure risks finance..
+Privacy risk is mid because the company manages sensitive data. Conflicting interest is
+high because it may want more data while users want privacy. Violation of rights is mid.
+- **Smartwatch Company Stakeholders:** Financial risk is low because the app will not be expensive at
+first. Privacy risk is mid because their devices collect the data. Conflicting interest is mid
+because they want app compatibility but not blame for mistakes.
+- **Family/Caregiver Stakeholders:** Financial risk is low because they usually do not pay for the
+service. Privacy risk is low unless the user shares information with them. Conflicting
+interest is mid because they may want more alerts while the user may want more
+privacy.
+- **Healthcare Regulator Stakeholders:** Financial risk is low because they are not customers. Privacy
+risk is low because they do not directly contain the data. Conflicting interest is high
+because they want a lot of innovation but also the need to protect safety and privacy.
+Violation of rights is mid if weak rules allow user privacy to be harmed.
 
 > **1.C.1.4 Ethical Safeguard**<br>
-In order to help with these issues, the app needs to be advertised as a support tool only and
-explain how it is only there to help users notice possible warning signs and track patterns. The
-alerts should have a calm and supportive tone and not sound concerning. Another safeguard is
-that the personal health data should stay private and only be visible to the user unless they
-choose to share it personally. The app should also let users control what gets logged, edited,
-deleted, or added to their doctor summary. The goal is to test and improve over time so there is
-more accuracy in alerts and to reduce false positives. These safeguards would help make the
-app feel more private and helpful
+To reduce the ethical impacts, the safeguards should focus on privacy, accuracy,
+and user control. One safeguard is to limit the app to only collecting the health data it
+actually needs for alerts and symptom tracking. This is supported by the ACM Code of
+Ethics section “Respect privacy” [2]. This safeguard is important because, as the ACLU
+Appellate Brief explains, metadata can reveal “a rich profile of every citizen as well as a
+vast record of citizens’ associations with one another” [1], which shows that even limited
+app data can still expose a lot about a user’s health patterns and personal life. Another
+safeguard is to give users control over their information. The app should let users
+choose what gets saved, deleted, or shared in their doctor summary. As mentioned
+above it should be made aware that the app is not a medical diagnosis. This would help
+reduce privacy concerns and lower the chance that users rely on the app too much.
+These safeguards should be designed by the AwareAI team, UI/UX designers,
+healthcare professionals, and privacy or ethics experts. This would involve privacy
+settings, shorter data retention, and clearer alert wording. Their effectiveness could be
+measured by accuracy in data and false positives, feedback, and whether users feel
+their data is being handled right.
 
 ### 1.C.2 Burnout and Focus Loss Prevention
 > **1.C.2.1 Objective and Key Result**<br>
