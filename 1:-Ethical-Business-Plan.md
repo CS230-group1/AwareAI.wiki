@@ -5,18 +5,7 @@
 
 ## 1.B Long-Term Vision Statement
 ### 1.B.1 Goals
-Our long term vision for this idea is to create an app that works with smartwatches and
-helps people keep track of things like stress, sleep, heart rate, activity, focus, and other
-physical symptoms they may notice throughout the day. The goal is for the app to use AI
-to look for patterns and warn users early if something seems off, such as rising anxiety,
-signs of relapse, unusual heart rate patterns, unusual fatigue, or when someone is losing
-focus and getting overwhelmed. It would also let users log what they are feeling in the
-moment, such as an odd sensation in their arm, dizziness, fatigue, brain fog, or anything
-else that feels unusual.This would help users notice patterns between certain tasks,
-routines, foods, stress, or physical activity and how those things may trigger symptoms or
-cause their heart rate to go up based on the data collected. The app could also create a list
-of things to bring up at the user’s next doctor visit so they do not forget important
-symptoms, questions, or changes they have noticed.
+Our long-term vision for this idea is to create an app that works with smartwatches and helps people keep track of things like stress, sleep, heart rate, activity, focus, and other physical symptoms they may notice throughout the day. The goal is for the app to use AI to look for patterns and warn users early if something seems off, such as rising anxiety, signs of relapse, unusual heart rate patterns, unusual fatigue, or when someone is losing focus and getting overwhelmed. It would do this by collecting and analyzing data such as abnormal heart rate increases, changes in sleep patterns, breathing patterns, and other unusual biometric signals that may suggest the user is under stress or experiencing a health-related issue. It would also let users log what they are feeling in the moment, such as an odd sensation in their arm, dizziness, fatigue, brain fog, or anything else that feels unusual. This would help users notice patterns between certain tasks, routines, foods, stress, or physical activity and how those things may trigger symptoms or cause their heart rate to go up based on the data collected. The app could also create a list of things to bring up at the user’s next doctor visit so they do not forget important symptoms, questions, or changes they have noticed.
 
 ### 1.B.2 Idea Origination
 This idea came from both real life needs and close personal experience. One part of the
