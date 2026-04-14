@@ -1,6 +1,5 @@
 CS230 Section 1 Group 1<br>
 Jerry Hernandez | Justin Marucut | Martha Vera-Mijares | Jon Yoon
-### This page introduces our business as well as addresses the potential ethical problems that may arise surrounding our business plan.
 
 ## 1.A Company Name:
 ### AwareAI
