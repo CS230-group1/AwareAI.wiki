@@ -54,7 +54,7 @@ can provide?
 
 ## 1.C Strategy with Ethical Impacts and Ethical Safeguards
 ### 1.C.1 Early Health Risk Detection & Alerting
-> **1.C.1.1 Objective and Key Result**<br>
+> **1.C.1.1 OKR 1 Objective and Key Result**<br>
 One OKR for AwareAI is #1: Early Health Risk Detection and Alerting. One
 objective is for the app to use AI, smartwatch data, and user symptom logs to help
 users notice early warning signs before their symptoms get worsen or even if they start
@@ -87,7 +87,7 @@ making the system accurate, safe, and private. Healthcare organizations are also
 stakeholders because the app deals with personal health information, so it has to follow
 privacy and safety rules.
 
-> **1.C.1.2 Metric(s) With Experiment(s)**<br>
+> **1.C.1.2 OKR 1 Metric(s) With Experiment(s)**<br>
 To measure the sucess of this OKR, AwareAI will focus on three main metrics:
 alert accuracy, false positive rate, and user feedback on usefulness since the app is
 supposed to help users notice possible health warning signs early, not send alerts that
@@ -113,7 +113,7 @@ positively then the goal will be met. These experiments would help AwareAI measu
 whether the app is accurate, avoids too many wrong alerts, and is actually useful to
 users.
 
-> **1.C.1.3 Ethical Impact(s)/Issues(s)**<br>
+> **1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)**<br>
 An ethical issue with this OKR is privacy. AwareAI would collect sensitive health
 data from smartwatch data and logs. If the app collects alot of data without having limits,
 users could lose trust in it. A similar issue happened in ACLU v. Clapper, where the
@@ -213,7 +213,7 @@ risk is low because they do not directly contain the data. Conflicting interest 
 because they want a lot of innovation but also the need to protect safety and privacy.
 Violation of rights is mid if weak rules allow user privacy to be harmed.
 
-> **1.C.1.4 Ethical Safeguard**<br>
+> **1.C.1.4 OKR 1 Ethical Safeguard**<br>
 To reduce the ethical impacts, the safeguards should focus on privacy, accuracy,
 and user control. One safeguard is to limit the app to only collecting the health data it
 actually needs for alerts and symptom tracking. This is supported by the ACM Code of
@@ -232,7 +232,7 @@ measured by accuracy in data and false positives, feedback, and whether users fe
 their data is being handled right.
 
 ### 1.C.2 Burnout and Focus Loss Prevention
-> **1.C.2.1 Objective and Key Result**<br>
+> **1.C.2.1 OKR 2 Objective and Key Result**<br>
 The objective of one OKR is to help detect the signs of loss of focus, burnout, and emotional
 exhaustion so users can slow down before it gets worse. For the app to slow it down, it will use
 scores on sleep quality, heart rate variability, activity, and self reported mood to make a score for
@@ -242,7 +242,7 @@ be to deliver focus and tell users to take breaks or do breathing exercises with
 within 90 days of launch. The last key result is to show improvement in the average sleep
 quality for users and a self reported stress over a 60 day use window.
 
-> **1.C.2.2 Metric(s) With Experiment(s)**<br>
+> **1.C.2.2 OKR 2 Metric(s) With Experiment(s)**<br>
 The metrics for this OKR are action rates after alerts, alert clarity and trust, and false alarm rate
 with fairness across groups. The first experiment is to have a 12 week pilot study with around
 250 users. Before the pilot starts, we would count opening a breathing exercise, accepting a
@@ -258,7 +258,7 @@ The third experiment measures false alarms and fairness. Every alert screen will
 feedback buttons like helpful, not relevant, and wrong. Each week, a clinician and a data
 scientist would do a review on a random group of flagged alerts.
 
-> **1.C.2.3 Ethical Impact(s)/Issues(s)**<br>
+> **1.C.2.3 OKR 2 Ethical Impact(s)/Issues(s)**<br>
 Burnout is a very well known but often invisible problem. There are people that do not know they
 are overwhelmed until they are already in crisis. Having an app to surface these patterns can
 help mental health and normalize having breaks. This is an important ethical impact because
@@ -327,7 +327,7 @@ safety, or biased alerts can lead to lost trust and legal problems. Family membe
 and outside technology partners face lower risk but they still have real risk because they may
 handle, receive, or depend on private information.
 
-> **1.C.2.4 Ethical Safeguard**<br>
+> **1.C.2.4 OKR 2 Ethical Safeguard**<br>
 The first safeguard is privacy by default. The app should collect only the necessary information
 needed for the alert feature. Most quick processing should happen on the device. Cloud upload
 should be limited and every sharing path should have a requirement to have separate opt-in
@@ -358,13 +358,13 @@ risk management guidance, WHO recommendations on inclusive and safe health AI, a
 guidance on clinical decision support software[1][2][5].
 
 ### 1.C.3 Sensitive Data Privacy & Security
-> **1.C.3.1 Objective and Key Result**<br>
+> **1.C.3.1 OKR 3 Objective and Key Result**<br>
 The objective of the Data Privacy and Security OKR is to protect the personal data that is
 collected from our users, including but not limited to users’ health history, health marker and
 personal log entries, and health and lifestyle trends created by our AI-generated insights. We will
 ensure our full transparency of our security standards and protocols with our users.
 
-> **1.C.3.2 Metric(s) With Experiment(s)**<br>
+> **1.C.3.2 OKR 3 Metric(s) With Experiment(s)**<br>
 It is important that we build trust with our users, ensuring their confidence with us
 handling their private data. We will be measuring our user trust with a survey, asking a minimum
 of 300 users a number of questions one week after they sign up.
@@ -378,7 +378,7 @@ determine which features have a usage rate of less than 10% of our current user 
 we will track user activity, which can allow us to delete accounts that have been inactive for two
 years along with their data.
 
-> **1.C.3.3 Ethical Impact(s)/Issues(s)**<br>
+> **1.C.3.3 OKR 3 Ethical Impact(s)/Issues(s)**<br>
 Section 1.6 of the ACM Code of Ethics Document [1] explains that computing
 professionals have the ethical responsibility to be transparent with users’ data. AwareAI requires
 users’ private health information, so it is important that our users know what data is being
@@ -442,7 +442,7 @@ the company stakeholders.
 stakeholders regarding data privacy and security. The privacy risk is low as potential
 security breaches may indirectly affect the trust with doctors who may advocate for this
 company.
-> **1.C.3.4 Ethical Safeguard**<br>
+> **1.C.3.4 OKR 3 Ethical Safeguard**<br>
 Ensuring our data collection is relevant and useful to the features of our application will
 be the focus of our safeguards. As previously mentioned, one safeguard would be to remove
 unused application features that collect user data. We will do this by tracking the usage of our
@@ -455,7 +455,7 @@ described in G. Suma’s article regarding Data Security practices [2], regular 
 important in finding security weaknesses and ensuring the security practices are up to date.
 
 ### 1.C.4 Responsible AI Accuracy & User Trust
-> **1.C.4.1 Objective and Key Result**<br>
+> **1.C.4.1 OKR 4 Objective and Key Result**<br>
 Objective: Our objective is to ensure the AI behind our app is accurate, explainable,
 and consistently improved so that our users trust its insights and are never misled or
 harmed by a flawed recommendation.<br>
@@ -468,7 +468,7 @@ board, beginning within 6 months of launch.<br>
 understand why the app gave me this suggestion" within the first 90 days of
 launch.
 
-> **1.C.4.2 Metric(s) With Experiment(s)**<br>
+> **1.C.4.2 OKR 4 Metric(s) With Experiment(s)**<br>
 It is important that we build trust with our users, ensuring their confidence in the
 AI-generated insights our app delivers. We will measure AI transparency through a one
 question in-app survey: "I understand why the app gave me this suggestion" on a scale
@@ -480,7 +480,7 @@ distributions across age, biological sex, and self-reported ethnicity. Any outpu
 where one group receives a recommendation more than 15% above or below the
 population mean will be flagged for model review.
 
-> **1.C.4.3 Ethical Impact(s)/Issues(s)**<br>
+> **1.C.4.3 OKR 4 Ethical Impact(s)/Issues(s)**<br>
 When our AI makes health recommendations without explaining its reasoning, it
 operates as a black box. Without explanation, users cannot tell if a recommendation is
 right for them, notice when something is wrong, or make a truly informed choice.
@@ -553,7 +553,7 @@ liability. Moderate privacy risk, as providers store and transmit sensitive heal
 are a high-value breach target, even with encryption and access controls in place. No
 conflicting interest risk.
 
-> **1.C.4.4 Ethical Safeguard**<br>
+> **1.C.4.4 OKR 4 Ethical Safeguard**<br>
 We will implement four safeguards to keep our AI accurate, explainable, and equitable.<br>
 • Mandatory plain-language rationale on every insight, identifying the specific data
 points behind each recommendation. Users can always tap an insight to see the
