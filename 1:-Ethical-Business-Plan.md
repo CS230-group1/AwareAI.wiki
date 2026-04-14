@@ -413,6 +413,18 @@ it is important that the data we collect is relevant to our application’s feat
 <td>none</td>
 <td>low</td>
 <td>none</td></tr>
+<tr>
+<td>Regulator</td>
+<td>none</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Cloud Provider</td>
+<td>none</td>
+<td>none</td>
+<td>none</td>
+</tr>
 </table>
 <!-- TABLE END -->
 
