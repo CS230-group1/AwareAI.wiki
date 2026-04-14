@@ -498,12 +498,26 @@ is an ethical requirement, not merely a compliance exercise.
 <td>Company</td>
 <td>mid</td>
 <td>none</td>
-<td>none</td></tr>
+<td>low</td>
+</tr>
 <tr>
 <td>Doctor</td>
 <td>none</td>
 <td>low</td>
-<td>none</td></tr>
+<td>low</td>
+</tr>
+<tr>
+<td>Regulator</td>
+<td>none</td>
+<td>none</td>
+<td>mid</td>
+</tr>
+<tr>
+<td>Cloud Provider</td>
+<td>low</td>
+<td>mid</td>
+<td>none</td>
+</tr>
 </table>
 <!-- TABLE END -->
 
@@ -512,10 +526,19 @@ unexplained insight could lead users to adopt harmful behaviors or ignore genuin
 medical signals.
 - **Company Stakeholder:** Moderate financial risk. A publicized harmful recommendation could trigger
 regulatory scrutiny and user churn. Proactively providing insight rationale and auditing
-directly reduces this risk.
-- **Doctor Stakeholder:** No financial or conflicting interest risk. Low privacy risk, but clinicians
-who act on unexplained AI output share responsibility for the outcome. Clear rationales
-in our reports reduce this risk.
+directly reduces this risk. Low conflicting interest risk, as commercial pressure to ship
+quickly may tension against the thoroughness required for safe model updates.
+- **Doctor Stakeholder:** No financial risk. Low privacy risk, but clinicians who act on unexplained AI
+output share responsibility for the outcome. Clear rationales in our reports reduce this
+risk. Low conflicting interest risk, as clinicians must balance their independent judgment
+against AI-generated recommendations their patients may over-rely on.
+- **Regulator Stakeholder:** No financial or privacy risk. Moderate conflicting interest risk — regulators
+must weigh consumer protection against not stifling beneficial health innovation, and
+guidance in this space is still evolving.
+- **Cloud Provider Stakeholder:** Low financial risk if a data breach or misuse triggers contractual
+liability. Moderate privacy risk, as providers store and transmit sensitive health data and
+are a high-value breach target, even with encryption and access controls in place. No
+conflicting interest risk.
 
 > **1.C.4.4 Ethical Safeguard**<br>
 We will implement four safeguards to keep our AI accurate, explainable, and equitable.<br>
