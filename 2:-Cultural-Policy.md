@@ -1,10 +1,11 @@
-### Insert Brief Description
-
-## 2.A Core Values<br>
-Insert content
-
-## 2.B Motivation<br>
-Insert content
-
-## 2.C Summary<br>
-Insert content
+##2: Cultural Policy<br>
+##2.A. Core Values<br>
+The core values of AwareAI are empathy, transparency, responsibility, and user empowerment. We want AwareAI to be thought of as a supportive and trustworthy health tool that helps people understand their own bodies without replacing medical professionals or making users feel dependent on the system. The company prioritizes building technology that improves awareness and decision-making rather than maximizing data collection or engagement.
+Empathy means designing every feature with the user’s emotional and physical wellbeing in mind. Since the app deals with sensitive health and mental state data, it should avoid judgmental language and reduce unnecessary stress caused by alerts. Responsibility means treating health-related predictions seriously and carefully validating any feature that could influence user behavior or medical decisions.
+Transparency is essential so users always understand what data is being collected, how it is used, and why the system produces certain insights. AwareAI should avoid “black box” behavior and instead provide clear, simple explanations for its recommendations. Empowerment means the app should help users make informed decisions about their health while still keeping control in their own hands. The goal is to support awareness, not replace personal judgment or medical advice.<br>
+##2.B. Motivation<br>
+We are motivated by the potential for technology to improve how people understand and manage their health in everyday life. We value systems that can turn passive data from wearables into meaningful insights that help users notice stress, fatigue, or health changes earlier than they normally would. There is strong interest in building something that can support both chronic condition management and general wellbeing.
+At the same time, we are cautious about the risks. We fear creating a system that overwhelms users with false alerts, causes anxiety, or leads to overreliance on AI for health decisions. We are also concerned about privacy risks, especially when dealing with highly sensitive biometric and behavioral data. Another concern is bias or inaccuracy in health predictions that could affect certain users more than others.
+These motivations shape a culture focused on careful design, ethical responsibility, and continuous validation of both technical performance and human impact.<br>
+##2.C. Summary<br>
+“Empathetic, transparent health empowerment”
