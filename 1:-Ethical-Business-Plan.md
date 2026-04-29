@@ -151,11 +151,13 @@ Section 1.6 of the ACM Code of Ethics Document [1] explains that computing profe
 | Company        | Mid            | None         | None                      |
 | Doctor         | None           | Low          | None                      |
 | Regulator      | None           | None         | None                      |
-| Cloud Provider | None           | None         | None                      |
+| Cloud Provider | Mid            | High         | None                      |
 
 - **Customer/User Stakeholder:** There are no direct financial or conflicting interest risks for our users regarding data privacy and security. The privacy risk for users is high, as the concern is for their private data. Users can have their data stolen and used without their permission. There can also be a lack of transparency, where their data is not being used for what they intended.
 - **Company Stakeholder:** There is a moderate financial risk for company stakeholders, as potential security breaches, failures, or lack of trust can negatively impact the user base and decrease the company's value. There are no privacy or conflicting interest risks for the company stakeholders.
 - **Doctor Stakeholder:** There is no financial or conflicting interest risk for our doctor stakeholders regarding data privacy and security. The privacy risk is low as potential security breaches may indirectly affect the trust with doctors who may advocate for this company.
+- **Regulator:** There are no financial, privacy, or conflicting interest risks for our regulator stakeholders.
+- **Cloud Provider:** The privacy risk for cloud providers is high due to the personal data that is being stored on the cloud. Because of that risk, there is also a financial risk associated with the cloud provider, given a potential security breach. If databases are compromised, trust of their customers will decline thus affecting their sales.
 
 ---
 
