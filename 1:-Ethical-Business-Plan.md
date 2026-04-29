@@ -433,116 +433,69 @@ which will help us find security weaknesses and ensure our security practices ar
 described in G. Suma’s article regarding Data Security practices [2], regular security audits are
 important in finding security weaknesses and ensuring the security practices are up to date.
 
-### 1.C.4 Responsible AI Accuracy & User Trust
-> **1.C.4.1 OKR 4 Objective and Key Result**<br>
-Objective: Our objective is to ensure the AI behind our app is accurate, explainable,
-and consistently improved so that our users trust its insights and are never misled or
-harmed by a flawed recommendation.<br>
-• We will publish a plain-language explanation for every AI-generated insight at
-launch.<br>
-• We will conduct quarterly bias audits on our AI outputs across demographic
-groups (age, gender, ethnicity) with results reviewed by an independent ethics
-board, beginning within 6 months of launch.<br>
-• We will achieve a rating of 4.0 or higher for the in-app survey question "I
-understand why the app gave me this suggestion" within the first 90 days of
-launch.
+# 1.C.4 Responsible AI Accuracy & User Trust
 
-> **1.C.4.2 OKR 4 Metric(s) With Experiment(s)**<br>
-It is important that we build trust with our users, ensuring their confidence in the
-AI-generated insights our app delivers. We will measure AI transparency through a one
-question in-app survey: "I understand why the app gave me this suggestion" on a scale
-of 1 to 5, presented after each insight. Our target is a mean score of 4.0 or higher within
-the first 90 days, tracked weekly and segmented by insight type (sleep, activity, heart
-rate).<br>
-Every quarter, we will run a demographic bias audit comparing recommendation
-distributions across age, biological sex, and self-reported ethnicity. Any output category
-where one group receives a recommendation more than 15% above or below the
-population mean will be flagged for model review.
+---
 
-> **1.C.4.3 OKR 4 Ethical Impact(s)/Issues(s)**<br>
-When our AI makes health recommendations without explaining its reasoning, it
-operates as a black box. Without explanation, users cannot tell if a recommendation is
-right for them, notice when something is wrong, or make a truly informed choice.
-Section 1.6 of the ACM Code of Ethics [1] obligates us to be transparent and avoid
-misleading users. Without that transparency, a user receiving an unexplained heart rate
-alert may panic, delay real medical care, or self-treat harmfully.<br>
-There is also an equity concern. AI models underrepresenting certain demographics
-perform less accurately for those groups, which in healthcare can directly worsen
-outcomes. Because our user base spans diverse ages and backgrounds, bias auditing
-is an ethical requirement, not merely a compliance exercise.
+## 1.C.4.1 OKR 4 Objective and Key Result
 
-**Expected Ethical Impact Risk Table**
-<!-- TABLE START -->
-<table>
-<tr>
-<th>Stake Holder</th>
-<th>Financial Risk</th>
-<th>Privacy Risk</th>
-<th>Conflicting Interest Risk</th>
-</tr>
-<tr>
-<td>Customer</td>
-<td>none</td>
-<td>high</td>
-<td>none</td>
-</tr>
-<tr>
-<td>Company</td>
-<td>mid</td>
-<td>none</td>
-<td>low</td>
-</tr>
-<tr>
-<td>Doctor</td>
-<td>none</td>
-<td>low</td>
-<td>low</td>
-</tr>
-<tr>
-<td>Regulator</td>
-<td>none</td>
-<td>none</td>
-<td>mid</td>
-</tr>
-<tr>
-<td>Cloud Provider</td>
-<td>low</td>
-<td>mid</td>
-<td>none</td>
-</tr>
-</table>
-<!-- TABLE END -->
+**Objective:** Our objective is to ensure the AI behind our app is accurate, explainable, and consistently improved so that our users trust its insights and are never misled or harmed by a flawed recommendation.
 
-- **Customer/User Stakeholder:** No financial or conflicting interest risk. Privacy risk is high — a flawed
-unexplained insight could lead users to adopt harmful behaviors or ignore genuine
-medical signals.
-- **Company Stakeholder:** Moderate financial risk. A publicized harmful recommendation could trigger
-regulatory scrutiny and user churn. Proactively providing insight rationale and auditing
-directly reduces this risk. Low conflicting interest risk, as commercial pressure to ship
-quickly may tension against the thoroughness required for safe model updates.
-- **Doctor Stakeholder:** No financial risk. Low privacy risk, but clinicians who act on unexplained AI
-output share responsibility for the outcome. Clear rationales in our reports reduce this
-risk. Low conflicting interest risk, as clinicians must balance their independent judgment
-against AI-generated recommendations their patients may over-rely on.
-- **Regulator Stakeholder:** No financial or privacy risk. Moderate conflicting interest risk — regulators
-must weigh consumer protection against not stifling beneficial health innovation, and
-guidance in this space is still evolving.
-- **Cloud Provider Stakeholder:** Low financial risk if a data breach or misuse triggers contractual
-liability. Moderate privacy risk, as providers store and transmit sensitive health data and
-are a high-value breach target, even with encryption and access controls in place. No
-conflicting interest risk.
+- We will publish a plain-language explanation for every AI-generated insight at launch, identifying the specific data points and model signals (e.g., deviation from a personal baseline heart rate trend or a 7-day sleep fragmentation pattern) behind each recommendation.
+- We will conduct quarterly bias audits on our AI outputs across demographic groups (age, gender, ethnicity) with results reviewed by an independent ethics board, beginning within 6 months of launch.
+- We will achieve a rating of 4.0 or higher for the in-app survey question "I understand why the app gave me this suggestion" within the first 90 days of launch.
 
-> **1.C.4.4 OKR 4 Ethical Safeguard**<br>
-We will implement four safeguards to keep our AI accurate, explainable, and equitable.<br>
-• Mandatory plain-language rationale on every insight, identifying the specific data
-points behind each recommendation. Users can always tap an insight to see the
-underlying data and dispute or override it.<br>
-• Independent quarterly ethics board review — comprising at least one clinician,
-one patient advocate, and one AI ethics researcher — with binding authority to
-require model changes before our next release.<br>
-• Clinical sign-off required for any change to health alert logic, including threshold
-adjustments or wording updates, before we deploy to production.<br>
-• User dispute and override mechanism, allowing users to flag any
-recommendation as incorrect and submit feedback to our model improvement
-team. Dispute rates will serve as a secondary quality signal alongside survey
-scores.
+---
+
+## 1.C.4.2 OKR 4 Metric(s) With Experiment(s)
+
+It is important that we build trust with our users, ensuring their confidence in the AI-generated insights our app delivers. We will measure AI transparency through a one-question in-app survey: "I understand why the app gave me this suggestion" on a scale of 1 to 5, presented after each insight. Our target is a mean score of 4.0 or higher within the first 90 days, tracked weekly and segmented by insight type (sleep, activity, heart rate). The survey will be surfaced to a random 50% sample of active users per week (estimated n = 2,000–4,000 responses per insight type over the 90-day window), with the remaining 50% serving as a holdout to detect any survey-induced behavior change.
+
+We will also measure recommendation accuracy against clinical benchmarks. A panel of at least three licensed clinicians will independently review a stratified random sample of 200 AI-generated recommendations per quarter — drawn equally across insight types and demographic groups — and rate each as clinically appropriate, borderline, or inappropriate. Our target is a clinical appropriateness rate of 90% or higher. Any insight type falling below 85% will trigger a mandatory model review before the next release cycle.
+
+Every quarter, we will run a demographic bias audit comparing recommendation distributions across age, biological sex, and self-reported ethnicity. Any output category where one group receives a recommendation more than 15% above or below the population mean will be flagged for model review. Bias audits will be conducted on a minimum sample of 500 users per demographic segment to ensure statistical power sufficient to detect a 15% distributional difference at p < 0.05.
+
+---
+
+## 1.C.4.3 OKR 4 Ethical Impact(s) / Issue(s)
+
+When our AI makes health recommendations without explaining its reasoning, it operates as a black box — and in a health context, that ambiguity can translate directly into patient harm. Consider a user who receives an unexplained elevated heart rate alert late at night: without context explaining that the flag was triggered by a temporary deviation during exercise recovery rather than a resting anomaly, the user may panic, avoid sleeping, or delay calling emergency services when a real cardiac event later occurs. Conversely, a user who receives repeated unexplained alerts they cannot evaluate may begin dismissing them entirely, normalizing a pattern that genuinely warrants clinical attention. Section 1.6 of the ACM Code of Ethics obligates us to be transparent and avoid misleading users. The system uses time-series analysis and predictive models to detect deviations from each user's personal health baseline; surfacing this logic in plain language is central to meaningful transparency [3].
+
+A second harm pathway involves demographic bias. Consider an older female user whose resting heart rate baseline is systematically underrepresented in our training data: the model may set her alert threshold too high, causing genuine arrhythmia signals to go unflagged while surfacing spurious activity-related alerts. Over weeks, this erodes her trust in the app and delays diagnosis. Because our user base spans diverse ages and backgrounds, bias auditing is an ethical requirement, not merely a compliance exercise.
+
+### Expected Ethical Impact Risk Table
+
+| Stakeholder         | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+|---------------------|----------------|--------------|---------------------------|
+| Customer/User       | None           | High         | None                      |
+| Company             | Mid            | None         | Low                       |
+| Doctor              | None           | Low          | Low                       |
+| Regulator           | None           | None         | Mid                       |
+| Cloud Provider      | Low            | Mid          | None                      |
+| Device Manufacturer | Low            | Mid          | Low                       |
+| Data Provider       | None           | Mid          | Low                       |
+
+- **Customer/User Stakeholder:** No financial or conflicting interest risk. Privacy risk is high — a flawed or unexplained insight could lead users to adopt harmful behaviors or ignore genuine medical signals. If a user misinterprets an ambiguous sleep quality alert as a sign of a serious disorder, they may seek unnecessary medication, restrict activity, or experience heightened health anxiety, all without any clinical basis.
+
+- **Company Stakeholder:** Moderate financial risk. If a harmful recommendation reaches users at scale — for example, an activity threshold miscalibrated for users with a chronic condition — the resulting liability exposure, regulatory scrutiny, and reputational damage could be severe. Low conflicting interest risk: commercial pressure to accelerate release timelines creates tension with the thorough validation that safe model updates require, and this tradeoff must be actively managed.
+
+- **Doctor Stakeholder:** No financial risk. Low privacy risk, but clinicians who act on unexplained AI output share responsibility for the outcome. If a physician receives an app-generated report flagging abnormal heart rate variability without explanation of the underlying threshold logic, they may order unnecessary tests or, worse, dismiss a genuine signal as an app artifact. Clear rationales in exported reports support informed independent judgment and protect both the patient and the clinician. Low conflicting interest risk, as doctors must balance their clinical assessment against recommendations their patients may over-rely on.
+
+- **Regulator Stakeholder:** No financial or privacy risk. Moderate conflicting interest risk — regulators must weigh consumer protection against not stifling beneficial health innovation. If our bias audit reveals systematic underperformance for a demographic group and we delay remediation to protect launch timelines, we create direct exposure under emerging AI accountability frameworks, including the EU AI Act's requirements for high-risk AI transparency and bias monitoring [2]. Proactive disclosure and audit transparency are the strongest mitigation.
+
+- **Cloud Provider Stakeholder:** Low financial risk if a data breach or misuse triggers contractual liability. Moderate privacy risk: providers store and transmit sensitive biometric data and represent a high-value breach target. A compromise at the infrastructure layer — even without a product-level failure — could expose years of health records, with consequences that are difficult to remediate. Cloud providers must be held to BAA standards and included in our incident response plan.
+
+- **Device Manufacturer Stakeholder:** Low financial risk if sensor inaccuracies contribute to a disputed recommendation. Moderate privacy risk, as raw biometric data flows from device to app before anonymization. If a firmware update silently changes how a device calculates heart rate, our model may begin generating systematically incorrect insights without any visible product failure on our end. Low conflicting interest risk: sensor firmware versions and known accuracy limitations must be logged in our audit trail to isolate root cause in such scenarios.
+
+- **Data Provider Stakeholder:** No financial risk. Moderate privacy risk if third-party reference datasets used in model training contain identifiable or insufficiently anonymized records — a risk that must be managed through data provenance review and contractual controls. Low conflicting interest risk: providers have a commercial interest in their datasets being used broadly, which may create pressure to understate known limitations or coverage gaps that could affect model fairness.
+
+---
+
+## 1.C.4.4 OKR 4 Ethical Safeguard
+
+We will implement four safeguards to keep our AI accurate, explainable, and equitable.
+
+- **Mandatory plain-language rationale on every insight**, identifying the specific data points behind each recommendation, including the time window analyzed and the baseline deviation that triggered it. Research on AI explainability confirms that user trust and appropriate reliance both increase when model reasoning is made visible at the point of decision [3]. Users can always tap an insight to see the underlying data and dispute or override it.
+- **Independent quarterly ethics board review** — comprising at least one clinician, one patient advocate, and one AI ethics researcher — with binding authority to require model changes before our next release.
+- **Clinical sign-off required for any change to health alert logic**, including threshold adjustments or wording updates, before we deploy to production.
+- **User dispute and override mechanism**, allowing users to flag any recommendation as incorrect and submit feedback to our model improvement team. Dispute rates will serve as a secondary quality signal alongside survey scores.
