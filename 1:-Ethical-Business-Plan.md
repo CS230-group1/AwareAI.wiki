@@ -9,34 +9,13 @@ Jerry Hernandez | Justin Marucut | Martha Vera-Mijares | Jon Yoon
 Our long term vision goal for AwareAI is to create a supporting health app that works with smartwatches to help users become more aware of their body’s patterns throughout their day. The app would track health signs such as heart rate, sleep, activity, stress patterns, breathing patterns, and other smartwatch data. It would also allow users to manually log symptoms they feel in the moment, such as dizziness, fatigue, brain fog, numbness, vision changes, or other unusual feelings. The goal is not for the app to diagnose users, but to help them notice when something seems different from their normal pattern. AwareAI would also give users helpful alerts based on their data that will tell the user they may need to take a break, rest, sleep more, lower their stress, or log a symptom. For example, if the app notices an abnormal heart rate pattern that may connect with stress, anxiety, poor sleep, or fatigue, it could notify the user and explain what data caused the alert. This would help users understand why the app is making a suggestion instead of just receiving a random warning. Over time the goat is for the app could also help users notice connections between stress, routines, activity, food, sleep, and symptoms A final goal is to help users keep better records for doctor visits. A lot of people forget symptoms, questions, or changes by the time they see their doctor. AwareAI would help create summaries of repeated symptoms, unusual patterns, and important changes, and notes that the user inputs, so users have a clearer list of things to bring up at their next appointment. This would make the app useful for daily support while also helping users communicate better with medical professionals.
 
 ### 1.B.2 Idea Origination
-This idea came from both real life needs and close personal experience. One part of the
-idea was inspired by our team’s close experience with Multiple Sclerosis (MS) and being
-around people with other chronic diseases, where symptoms can change from day to day
-and it can be hard to remember everything by the time a doctor’s appointment comes
-around. It also came from seeing how smartwatches already collect a lot of health data,
-but most of the time they only show numbers without helping people fully understand
-what those patterns might mean to them. Instead of just tracking information we wanted
-an app to actually help people connect the dots between how they feel, what they are
-doing, and what may be affecting their health and how certain tasks may lead to
-unwanted effects based on the data. We also saw how this idea could help not only people
-with chronic illnesses, but also students, workers, and others dealing with stress, burnout,
-and health concerns that can build up over time.
+This idea came from both real-life needs and close personal experience. One part of the idea was inspired by our team’s close experience with Multiple Sclerosis (MS) and being around people with other chronic illnesses, where symptoms can change from day to day and it can be hard to remember everything by the time a doctor’s appointment comes around. Stress is also a big factor because it can make symptoms feel worse, but it is not always easy to notice or track in the moment. That is why we thought an app that warns users when their stress, heart rate, sleep, or symptoms seem off could be helpful, while also giving simple suggestions like taking a break, resting, drinking water, or logging how they feel.
+It also came from seeing how smartwatches already collect a lot of health data, but most of the time they only show numbers without helping people fully understand what those patterns might mean to them. Instead of just tracking information, we wanted an app to help people connect the dots between how they feel, what they are doing, and what may be affecting their health. We also saw how this idea could help not only people with chronic illnesses, but also students, workers, and others dealing with stress, burnout, and health concerns that can build up over time.
 
 ### 1.B.3 Purpose/Values/Mission
-The purpose of this idea is to create something that feels useful, supportive, and practical
-for multiple people in different scenarios.. The mission is to help users better understand
-their bodies, symptoms, and stress patterns while also giving them early warnings and
-simple suggestions that may help prevent things from getting worse. The values behind
-this idea are prevention, privacy, empathy, and support. Prevention in a way that it is
-always better to notice warning signs early instead of waiting until someone is already
-overwhelmed or dealing with stronger symptoms. Privacy in a way that health
-information is personal and should stay with the user. Empathy is also important because
-the app should support people without making them feel judged, ashamed, or guilty for
-what they are experiencing. The most important is support because the app is meant to
-help users feel more aware, prepared, and feel some sense of control, especially when it
-comes to managing symptoms and speaking with their doctor. Overall, the mission is to
-create an app that helps people track what they are feeling, understand how their body
-reacts to certain tasks or situations, and be better prepared to take care of their health.
+The purpose of this idea is to create something that feels useful, supportive, and practical for people in different situations. The mission is to help users better understand their bodies, symptoms, and stress patterns while also giving them early warnings and simple suggestions that may help prevent things from getting worse. The app is meant to help users notice when they may need to take a break, rest, drink water, log a symptom, or bring something up to their doctor.
+
+The values behind this idea are prevention, privacy, empathy, and support. Prevention connects to the idea that noticing warning signs early can prevent symptoms from getting worse instead of waiting until someone is already overwhelmed or dealing with stronger symptoms. Since health information is personal, privacy also matters because users should have control over what they track and share. Lastly, empathy plays a big role because the app should support people without making them feel judged, ashamed, or guilty for what they are experiencing. Also, support, since it closely relates to empathy, is one of the values because the app is meant to help users feel more aware, prepared, and in control, especially when managing symptoms or speaking with their doctor.The mission is to create an app that helps people track what they are feeling, understand how their body reacts to certain tasks or situations, and be better prepared to take care of their health.
 
 ### 1.B.4 Key Questions
 * How can AwareAI improve the care that patients receive and the care that doctors
