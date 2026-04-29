@@ -10,7 +10,10 @@
 
 [6] Federal Trade Commission. (2023, February 1). *FTC finalizes order against GoodRx for sharing consumers’ sensitive health information for advertising*. https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-finalizes-order-against-goodrx-sharing-consumers-sensitive-health-information-advertising
 
-[7] Koerber, S. M., et al. (wearable heart-rate accuracy review).
+[7] Daniel Koerber, Shawn Khan, Tahmina Shamsheri, Abirami Kirubarajan, and Sangeeta
+Mehta. 2022. Accuracy of Heart Rate Measurement with Wrist-Worn Wearable Devices
+in Various Skin Tones: a Systematic Review. Journal of Racial and Ethnic Health
+Disparities, 1-9. https://link.springer.com/article/10.1007/s40615-022-01446-9
 
 [8] G. Suma. December 2024. Acceldata. Retrieved from
 https://www.acceldata.io/blog/data-security-and-privacy-essential-strategies-for-protecting-sensit
