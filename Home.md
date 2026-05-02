@@ -6,7 +6,7 @@ Jerry Hernandez | Justin Marucut | Martha Vera-Mijares | Jon Yoon
 ***
 
 AwareAI Report (PDF)<br>
-[Attach PDF File]
+[CS230_S1G1_Wiki.pdf](https://github.com/user-attachments/files/27293211/CS230_S1G1_Wiki.pdf)
 
 AwareAI Presentation (MP4)<br>
 [Attach MP4 File]
